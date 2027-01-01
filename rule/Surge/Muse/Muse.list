@@ -1,0 +1,11 @@
+# Migrated 2027-01-01 by Muse for Fdasa88888
+# Source: https://github.com/Tartarus2014/Loon-Script Rule/Other/Muse.lsr
+# Maintained in this repo from now on; rule content unchanged at migration.
+# > muse.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
