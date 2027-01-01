@@ -6,7 +6,7 @@
 
 - `rule/Surge/<服务>/<服务>.list` — Surge RULE-SET 规则集
 - `rule/Surge/<服务>/<服务>_Domain.list` — Surge DOMAIN-SET 域名集
-- `rule/Surge/AdBlock/adrules-surge.conf` — 广告拦截规则（REJECT）
+- `rule/Surge/AdBlock/adrules-surge-1.conf … -8.conf` — 广告拦截规则（REJECT，因推送大小限制拆 8 片，Surge 引用 8 行）
 - `rule/Surge/China/cn.list` — 国内直连补充
 - `rule/Surge/Muse/Muse.list` — Meta Muse / Meta AI 域名
 - `rule/Surge/Unbreak/Unbreak.list` — 自维护直连补充（原根目录 Unbreak.list 保留副本，Surge 已改引用新路径）
@@ -19,7 +19,7 @@
 - blackmatrix7/ios_rule_script（已归档停更）：PayPal、Tencent、ChinaMedia、OpenAI、GitHub、Telegram、YouTube、Netflix、Disney、GlobalMedia、Google、Proxy、Apple、Microsoft
 - Blankwonder/surge-list（停更）：China/cn.list
 - Tartarus2014/Loon-Script：Muse/Muse.list
-- adrules.top：AdBlock/adrules-surge.conf
+- adrules.top：AdBlock/adrules-surge-*.conf
 
 ## 维护方式
 
